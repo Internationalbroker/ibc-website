@@ -493,6 +493,20 @@ footer {
   font-size: 12px;
 }
 
+.footer-trustpilot {
+  font-size: 12px;
+  color: rgba(255,255,255,0.6);
+  text-decoration: none;
+}
+
+.footer-trustpilot:hover {
+  text-decoration: underline;
+}
+
+.footer-trustpilot-stars {
+  color: #00b67a;
+}
+
 .footer-legal {
   flex: 0 0 100%;
   padding-top: 20px;
